@@ -1,8 +1,6 @@
 # Status
 
-Last updated: 2026-12-28. Current release: 0.1.2.
-
-2026-12-28 (driver only, not yet installed on the hub): `hubitat/echo-bridge-device.groovy` now allows text up to 500 characters (user decision). The bridge (`MAX_TEXT_LENGTH` max 250) and alexa-remote2 (`speak` max 250) are unchanged, so text of 251–500 characters now fails at the bridge with HTTP 400 instead of being refused on the hub. Checked with a groovyc 2.5 compile; no hardware test.
+Last updated: 2026-11-22. Current release: 0.1.2.
 
 2026-11-22 (docs only): README Option B rewritten as step-by-step Debian + PM2 setup after forum feedback. The PM2 commands (start, logs, restart, stop, save) were checked in a `node:24-bookworm` container; `pm2 startup` (systemd) was not, since containers have no init.
 

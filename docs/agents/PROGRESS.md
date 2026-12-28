@@ -12,7 +12,6 @@ Initial release 0.1.2 (2026-11-21) is deployed and all three features work from 
 - License: MIT, copyright Nathan Maxwell (`LICENSE`), confirmed by user 2026-11-20.
 - Repository layout (user, 2026-11-20): agent working files live in `docs/agents/`; commit email is the GitHub no-reply address; GitHub repo `ndmax/echo-bridge`, public since 2026-11-20.
 - Docs after release (user, 2026-11-21): build-phase files (start prompt, workspace setup, Codex instructions, implementation plan, feasibility) removed; `research.md` keeps the evidence, `status.md` the current state.
-- Hubitat driver text limit raised to 500 characters (user, 2026-12-28). Bridge and alexa-remote2 still cap at 250, so text over 250 is rejected by the bridge.
 
 ## Next
 - Optional user checks: see `../status.md`.
