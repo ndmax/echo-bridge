@@ -255,7 +255,7 @@ All routes except `/health` need `Authorization: Bearer <BRIDGE_TOKEN>`. Bodies 
 **`accepted` means Amazon accepted the request.** Amazon gives no confirmation that the Echo actually spoke or played.
 
 Limits (configurable in `.env`):
-- text: 250 characters, no `<` or `>`
+- text: 250 characters per request, no `<` or `>`. The Hubitat driver accepts up to 750 and splits longer text at sentence ends into one request per chunk, each sent after the previous one is accepted and has had time to be spoken. On a zone each chunk is one announcement, so the chime plays before each chunk.
 - zones: 2–10 Echos
 - rate: about 6 actions per minute, burst 3
 - after Amazon throttles a request: a 60 s pause, during which requests get `429` with `Retry-After`
