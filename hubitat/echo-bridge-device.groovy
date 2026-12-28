@@ -32,7 +32,9 @@ metadata {
     }
 }
 
-@Field static final Integer MAX_TEXT_LENGTH = 250
+// User decision (2026-12-28): 500 on the hub. The bridge and alexa-remote2 still cap
+// text at 250, so longer text is now rejected by the bridge (HTTP 400) instead of here.
+@Field static final Integer MAX_TEXT_LENGTH = 500
 @Field static final Integer MAX_URL_LENGTH = 200
 
 void installed() {
